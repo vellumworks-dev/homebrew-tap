@@ -5,8 +5,7 @@ cask "markwell" do
   sha256 arm:   "784c0bc4d0140d8bc6a52db0edae5729207f47df3056258452a3dcc218d55d3e",
          intel: "db153f868ecf700a5fc92bee2fc1b3fd323d3459ac1823d113449b3e773cba23"
 
-  url "https://github.com/vellumworks-dev/markwell-releases/releases/download/v#{version}/Markwell-#{version}#{arch}.dmg",
-      verified: "github.com/vellumworks-dev/markwell-releases/"
+  url "https://github.com/vellumworks-dev/markwell-releases/releases/download/v#{version}/Markwell-#{version}#{arch}.dmg"
   name "Markwell"
   desc "Offline-first Markdown reader, visual/split editor, and native vector PDF exporter"
   homepage "https://vellumworks.dev/"

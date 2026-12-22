@@ -1,9 +1,9 @@
 cask "markwell" do
   arch arm: "-arm64", intel: ""
 
-  version "1.0.0"
-  sha256 arm:   "784c0bc4d0140d8bc6a52db0edae5729207f47df3056258452a3dcc218d55d3e",
-         intel: "db153f868ecf700a5fc92bee2fc1b3fd323d3459ac1823d113449b3e773cba23"
+  version "1.0.1"
+  sha256 arm:   "ce34b8675c30432bfdbcf2d404eec1cf52895a6ed6e533faa4b2d521473f0487",
+         intel: "d085c3cbcb9fdc539e252c7571de7ed50d6081b102706044534125f61910185b"
 
   url "https://github.com/vellumworks-dev/markwell-releases/releases/download/v#{version}/Markwell-#{version}#{arch}.dmg"
   name "Markwell"
